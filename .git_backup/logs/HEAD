@@ -1,0 +1,12 @@
+0000000000000000000000000000000000000000 f0eaca9838e305fb4116e962daa24181dd6e63b6 Aaron <aaronihou16@gmail.com> 1749583285 +0000	commit (initial): feat: ajout des services API et dépendance http
+f0eaca9838e305fb4116e962daa24181dd6e63b6 bd69b7b39fa712c3f5847bd08605f804b9e1fa5f Aaron <aaronihou16@gmail.com> 1750165862 +0000	commit: Ajout du service de cours mock
+bd69b7b39fa712c3f5847bd08605f804b9e1fa5f bd69b7b39fa712c3f5847bd08605f804b9e1fa5f Aaron <aaronihou16@gmail.com> 1750166951 +0000	checkout: moving from master to main
+bd69b7b39fa712c3f5847bd08605f804b9e1fa5f ba4b0c82fd68d82487d2743bf1aed948afd5b3e8 Aaron <aaronihou16@gmail.com> 1750168305 +0000	commit (merge): Merge des modifications et ajout des fichiers du projet Flutter
+ba4b0c82fd68d82487d2743bf1aed948afd5b3e8 ba4b0c82fd68d82487d2743bf1aed948afd5b3e8 Aaron <aaronihou16@gmail.com> 1750366412 +0000	checkout: moving from main to main
+ba4b0c82fd68d82487d2743bf1aed948afd5b3e8 78644f14ae55e20ca7fe4e8f30597f4c65baa6b6 Aaron <aaronihou16@gmail.com> 1753783602 +0000	commit: Redesign dashboard: ultra-futuristic, animated, 3D, glassmorphism, particles, immersive UI
+78644f14ae55e20ca7fe4e8f30597f4c65baa6b6 5372147e89e68cd588901d6e0b18116a3446599f Aaron <aaronihou16@gmail.com> 1753783880 +0000	pull origin main --rebase (start): checkout 5372147e89e68cd588901d6e0b18116a3446599f
+5372147e89e68cd588901d6e0b18116a3446599f 78644f14ae55e20ca7fe4e8f30597f4c65baa6b6 Aaron <aaronihou16@gmail.com> 1754262344 +0000	rebase (abort): returning to refs/heads/main
+78644f14ae55e20ca7fe4e8f30597f4c65baa6b6 0000000000000000000000000000000000000000 Cédric Aaron <aaronihou16@gmail.com> 1763975285 +0000	Branch: renamed refs/heads/main to refs/heads/main
+78644f14ae55e20ca7fe4e8f30597f4c65baa6b6 78644f14ae55e20ca7fe4e8f30597f4c65baa6b6 Cédric Aaron <aaronihou16@gmail.com> 1763975285 +0000	Branch: renamed refs/heads/main to refs/heads/main
+78644f14ae55e20ca7fe4e8f30597f4c65baa6b6 78644f14ae55e20ca7fe4e8f30597f4c65baa6b6 Cédric Aaron <aaronihou16@gmail.com> 1763975820 +0000	reset: moving to HEAD
+78644f14ae55e20ca7fe4e8f30597f4c65baa6b6 78644f14ae55e20ca7fe4e8f30597f4c65baa6b6 Cédric Aaron <aaronihou16@gmail.com> 1763976400 +0000	reset: moving to HEAD

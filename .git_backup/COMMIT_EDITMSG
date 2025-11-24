@@ -1,0 +1,164 @@
+Redesign dashboard: ultra-futuristic, animated, 3D, glassmorphism, particles, immersive UI
+
+# Conflicts:
+#	lib/main.dart
+#	lib/models.dart
+#	pubspec.lock
+#	pubspec.yaml
+
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# interactive rebase in progress; onto 5372147
+# Last command done (1 command done):
+#    pick 78644f1 # Redesign dashboard: ultra-futuristic, animated, 3D, glassmorphism, particles, immersive UI
+# No commands remaining.
+# You are currently rebasing branch 'main' on '5372147'.
+#
+# Changes to be committed:
+#	deleted:    .gitignore
+#	new file:   .idea/.gitignore
+#	new file:   .idea/caches/deviceStreaming.xml
+#	new file:   .idea/vcs.xml
+#	deleted:    .metadata
+#	deleted:    README.md
+#	deleted:    analysis_options.yaml
+#	deleted:    android/.gitignore
+#	deleted:    android/app/build.gradle
+#	deleted:    android/app/src/debug/AndroidManifest.xml
+#	deleted:    android/app/src/main/AndroidManifest.xml
+#	deleted:    android/app/src/main/kotlin/com/example/orien_track_app/MainActivity.kt
+#	deleted:    android/app/src/main/res/drawable-v21/launch_background.xml
+#	deleted:    android/app/src/main/res/drawable/launch_background.xml
+#	deleted:    android/app/src/main/res/mipmap-hdpi/ic_launcher.png
+#	deleted:    android/app/src/main/res/mipmap-mdpi/ic_launcher.png
+#	deleted:    android/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+#	deleted:    android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png
+#	deleted:    android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png
+#	deleted:    android/app/src/main/res/values-night/styles.xml
+#	deleted:    android/app/src/main/res/values/styles.xml
+#	deleted:    android/app/src/profile/AndroidManifest.xml
+#	deleted:    android/build.gradle
+#	deleted:    android/gradle.properties
+#	deleted:    android/gradle/wrapper/gradle-wrapper.properties
+#	deleted:    android/settings.gradle
+#	deleted:    ios/.gitignore
+#	deleted:    ios/Flutter/AppFrameworkInfo.plist
+#	deleted:    ios/Flutter/Debug.xcconfig
+#	deleted:    ios/Flutter/Release.xcconfig
+#	deleted:    ios/Runner.xcodeproj/project.pbxproj
+#	deleted:    ios/Runner.xcodeproj/project.xcworkspace/contents.xcworkspacedata
+#	deleted:    ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+#	deleted:    ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+#	deleted:    ios/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme
+#	deleted:    ios/Runner.xcworkspace/contents.xcworkspacedata
+#	deleted:    ios/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+#	deleted:    ios/Runner.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+#	deleted:    ios/Runner/AppDelegate.swift
+#	deleted:    ios/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json
+#	deleted:    ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png
+#	deleted:    ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@1x.png
+#	deleted:    ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@2x.png
+#	deleted:    ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@3x.png
+#	deleted:    ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@1x.png
+#	deleted:    ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@2x.png
+#	deleted:    ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@3x.png
+#	deleted:    ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@1x.png
+#	deleted:    ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@2x.png
+#	deleted:    ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@3x.png
+#	deleted:    ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@2x.png
+#	deleted:    ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@3x.png
+#	deleted:    ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@1x.png
+#	deleted:    ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@2x.png
+#	deleted:    ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-83.5x83.5@2x.png
+#	deleted:    ios/Runner/Assets.xcassets/LaunchImage.imageset/Contents.json
+#	deleted:    ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage.png
+#	deleted:    ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@2x.png
+#	deleted:    ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@3x.png
+#	deleted:    ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md
+#	deleted:    ios/Runner/Base.lproj/LaunchScreen.storyboard
+#	deleted:    ios/Runner/Base.lproj/Main.storyboard
+#	deleted:    ios/Runner/Info.plist
+#	deleted:    ios/Runner/Runner-Bridging-Header.h
+#	deleted:    ios/RunnerTests/RunnerTests.swift
+#	deleted:    lib/models/career.dart
+#	deleted:    lib/models/category.dart
+#	deleted:    lib/models/quiz.dart
+#	deleted:    lib/models/quiz_answer.dart
+#	deleted:    lib/models/quiz_question.dart
+#	deleted:    lib/models/user.dart
+#	deleted:    linux/.gitignore
+#	deleted:    linux/CMakeLists.txt
+#	deleted:    linux/flutter/CMakeLists.txt
+#	deleted:    linux/flutter/generated_plugin_registrant.cc
+#	deleted:    linux/flutter/generated_plugin_registrant.h
+#	deleted:    linux/flutter/generated_plugins.cmake
+#	deleted:    linux/runner/CMakeLists.txt
+#	deleted:    linux/runner/main.cc
+#	deleted:    linux/runner/my_application.cc
+#	deleted:    linux/runner/my_application.h
+#	deleted:    macos/.gitignore
+#	deleted:    macos/Flutter/Flutter-Debug.xcconfig
+#	deleted:    macos/Flutter/Flutter-Release.xcconfig
+#	deleted:    macos/Flutter/GeneratedPluginRegistrant.swift
+#	deleted:    macos/Runner.xcodeproj/project.pbxproj
+#	deleted:    macos/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+#	deleted:    macos/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme
+#	deleted:    macos/Runner.xcworkspace/contents.xcworkspacedata
+#	deleted:    macos/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+#	deleted:    macos/Runner/AppDelegate.swift
+#	deleted:    macos/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json
+#	deleted:    macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_1024.png
+#	deleted:    macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_128.png
+#	deleted:    macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_16.png
+#	deleted:    macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_256.png
+#	deleted:    macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_32.png
+#	deleted:    macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_512.png
+#	deleted:    macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_64.png
+#	deleted:    macos/Runner/Base.lproj/MainMenu.xib
+#	deleted:    macos/Runner/Configs/AppInfo.xcconfig
+#	deleted:    macos/Runner/Configs/Debug.xcconfig
+#	deleted:    macos/Runner/Configs/Release.xcconfig
+#	deleted:    macos/Runner/Configs/Warnings.xcconfig
+#	deleted:    macos/Runner/DebugProfile.entitlements
+#	deleted:    macos/Runner/Info.plist
+#	deleted:    macos/Runner/MainFlutterWindow.swift
+#	deleted:    macos/Runner/Release.entitlements
+#	deleted:    macos/RunnerTests/RunnerTests.swift
+#	deleted:    mockdata/mock_course_service.dart
+#	deleted:    mockdata/mock_data.dart
+#	modified:   orien_track_app
+#	modified:   pubspec.lock
+#	deleted:    test/widget_test.dart
+#	deleted:    web/favicon.png
+#	deleted:    web/icons/Icon-192.png
+#	deleted:    web/icons/Icon-512.png
+#	deleted:    web/icons/Icon-maskable-192.png
+#	deleted:    web/icons/Icon-maskable-512.png
+#	deleted:    web/index.html
+#	deleted:    web/manifest.json
+#	deleted:    windows/.gitignore
+#	deleted:    windows/CMakeLists.txt
+#	deleted:    windows/flutter/CMakeLists.txt
+#	deleted:    windows/flutter/generated_plugin_registrant.cc
+#	deleted:    windows/flutter/generated_plugin_registrant.h
+#	deleted:    windows/flutter/generated_plugins.cmake
+#	deleted:    windows/runner/CMakeLists.txt
+#	deleted:    windows/runner/Runner.rc
+#	deleted:    windows/runner/flutter_window.cpp
+#	deleted:    windows/runner/flutter_window.h
+#	deleted:    windows/runner/main.cpp
+#	deleted:    windows/runner/resource.h
+#	deleted:    windows/runner/resources/app_icon.ico
+#	deleted:    windows/runner/runner.exe.manifest
+#	deleted:    windows/runner/utils.cpp
+#	deleted:    windows/runner/utils.h
+#	deleted:    windows/runner/win32_window.cpp
+#	deleted:    windows/runner/win32_window.h
+#
+# Changes not staged for commit:
+#	modified:   orien_track_app (modified content, untracked content)
+#
+# Untracked files:
+#	.dart_tool/
+#
